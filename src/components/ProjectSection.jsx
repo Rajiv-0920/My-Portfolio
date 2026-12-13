@@ -9,6 +9,7 @@ import hardware_monitor from '../assets/hardware_monitor.png';
 import whiteboard from '../assets/whiteboard.png';
 import whiteboard_components from '../assets/whiteboard-components.png';
 import collaborative_code from '../assets/collaborative-code.png';
+import collab_board from '../assets/collab-board.png';
 import codebridge_dashboard from '../assets/codebridge-dashboard.png';
 import { RadioTower, Github, ExternalLink } from 'lucide-react'; // Added cleaner icons
 import ProjectImageSlider from './ProjectImageSlider';
@@ -28,9 +29,7 @@ const projects = [
       'MongoDB',
       'JWT',
     ],
-    images: [
-      'https://private-user-images.githubusercontent.com/133740418/691373958-adc2fbb0-d380-4e40-b82d-11be9b93e20d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTcxNDgxMjUsIm5iZiI6MTc5NzE0NzgyNSwicGF0aCI6Ii8xMzM3NDA0MTgvNjkxMzczOTU4LWFkYzJmYmIwLWQzODAtNGU0MC1iODJkLTExYmU5YjkzZTIwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjEzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIxM1QwNzQzNDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03NGQwMmU2NjZkMzZiMjZjN2QwOGQ1M2YxNmIyYjFiNzkxMzEwYTM1YjNhMDk5YmQ1ZDJiNjJhYjIyZmY0MGI4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.xKnF2R3RXPA5s-DUEBN36DIszYlE55_546UYfVjcEFE',
-    ], // add your screenshots
+    images: [collab_board], // add your screenshots
     liveLink: 'https://collab-board-ebon-five.vercel.app/',
     githubLink: 'https://github.com/Rajiv-0920/collab-board',
   },
