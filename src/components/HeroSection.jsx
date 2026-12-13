@@ -34,7 +34,7 @@ const skills = [
   {
     name: 'Framer Motion',
     category: 'Frontend',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/framermotion/framermotion-original.svg',
+    icon: 'https://svgk.it/library/motion_dark.svg',
     className: 'invert',
   },
   {
